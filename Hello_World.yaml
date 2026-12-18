@@ -1,7 +1,17 @@
-- name: Hello World Sample
-  hosts: all
-  become: yes
+
+---
+- name: Install and configure Apache HTTP Server
+  hosts: webservers
+  become: true
+
   tasks:
-    - name: Hello Message
-      ansible.builtin.debug:
-        msg: "Hello World - update in repo hub - update 1"
+    - name: Install httpd package
+      ansible.builtin.dnf:
+        name: httpd
+        state: present
+
+    - name: Start and enable httpd service
+      ansible.builtin.service:
+        name: httpd
+        state: started
+        enabled: true
