@@ -1,6 +1,7 @@
 - name: Hello World Sample
   hosts: all
+  become: yes
   tasks:
     - name: Hello Message
-      debug:
+      ansible.builtin.debug:
         msg: "Hello World - update in repo hub - update 1
