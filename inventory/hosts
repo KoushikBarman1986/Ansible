@@ -1,4 +1,2 @@
-[appservers]
-node-10 ansible_host=172.31.38.79 ansible_user=ansible
 [webservers]
 node-11 ansible_host=172.31.38.79 ansible_user=ansible
