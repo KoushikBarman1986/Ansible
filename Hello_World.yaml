@@ -4,4 +4,4 @@
   tasks:
     - name: Hello Message
       ansible.builtin.debug:
-        msg: "Hello World - update in repo hub - update 1
+        msg: "Hello World - update in repo hub - update 1"
